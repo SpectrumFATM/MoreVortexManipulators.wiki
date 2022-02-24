@@ -5,3 +5,13 @@ The medical data include:
 * Health (Out of 20.0)
 * Hunger (Out of 20)
 * Co-Ordinates (X, Y, Z)
+
+The Bio-Scanner can be found in the diagnostic category.
+
+# Waypoints
+The Waypoint function allows the wearer to save their current location to their Vortex Manipulator and travel back to it at a later time. Waypoints are specific to each device, meaning anyone with that device is able to view its waypoints and if lost, the waypoints will be lost too. 
+
+By default Vortex Manipulators have no waypoints.
+
+Waypoints can be found in the teleportation category.
+
