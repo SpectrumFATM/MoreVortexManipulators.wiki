@@ -15,3 +15,6 @@ By default Vortex Manipulators have no waypoints.
 
 Waypoints can be found in the teleportation category.
 
+# Randomiser
+
+The Randomiser function displaced the wearer to a position on the surface within 100 blocks on the X and Z axis. 
