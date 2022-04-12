@@ -8,4 +8,4 @@ It is crafted using:
 * 1x Dematerialisation Circuit
 * 1x Fluid Link
 
-![Temporal Eraser Crafting Recipe](https://imgur.com/kfqFJet.png)
+![Temporal Eraser Crafting Recipe](https://i.imgur.com/o6hpeHa.png)
