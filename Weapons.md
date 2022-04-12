@@ -4,7 +4,7 @@ The temporal eraser is a weapon developed from salvaged Dalek technology that er
 It is crafted using:
 * 4x Iron Ingots
 * 2x Xion Crystals
-* 1x Empty Basic Artron Battery
+* 1x Empty Artron Battery (High)
 * 1x Dematerialisation Circuit
 * 1x Fluid Link
 
